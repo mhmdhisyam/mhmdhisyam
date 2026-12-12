@@ -30,6 +30,10 @@ Berikut beberapa proyek dan tugas yang telah saya kerjakan:
 
 1. **[Kedai Senja : Website CRUD ](https://github.com/mhmdhisyam/kedai_senja.git)**  
    *Proyek pengembangan aplikasi web menggunakan Python dan framework Django.*
+2. **[MoneyTrack : Aplikasi Desktop Manajemen Keuangan](https://github.com/mhmdhisyam/moneytrack-python.git)**  
+   *Proyek pengembangan aplikasi desktop menggunakan Python, Tkinter, dan SQLite.*
+
+   
 
 ## Sedang Dipelajari
 
