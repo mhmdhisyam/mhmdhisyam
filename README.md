@@ -1,27 +1,58 @@
-# Halo, saya Muhammad Hisyam 
+# Halo, Saya Hisyam 👋
 
-Mahasiswa S1 Informatika yang sedang fokus belajar dan mendalami **Web Development**. Saya senang mengubah desain dan ide menjadi halaman web yang interaktif, serta terus belajar membangun aplikasi web yang fungsional dari awal.
+Saya adalah mahasiswa S1 Informatika yang memiliki ketertarikan pada pemrograman dan pengembangan perangkat lunak.
 
-- Saat ini sedang belajar: **HTML, CSS, JavaScript, dan Framework yang sedang dipelajari Django dan Tailwind CSS**
-- Sedang mengerjakan: **Proyek latihan web & tugas kuliah pemrograman web**
-- Target saat ini: **Membangun portofolio proyek web dan mencari pengalaman kolaborasi / magang**
-- Hubungi saya: **mhmmdhisyam404@gmali.com** <!--| **[Link LinkedIn]**-->
+Akun GitHub ini saya gunakan untuk mendokumentasikan perjalanan belajar, membagikan proyek pribadi, latihan coding, serta tugas-tugas perkuliahan.
 
----
+## Tentang Saya
 
-### Teknologi yang Sedang Dipelajari & Digunakan
+- Mahasiswa S1 Informatika
+- Tertarik pada Software Engineering dan Web Development
+- Sedang mempelajari dasar-dasar pemrograman dan membangun berbagai proyek
+- Mengeksplorasi teknologi baru melalui praktik dan pembelajaran di perkuliahan
 
-**Dasar Web (Frontend):**
-HTML, CSS, JavaScript
+## Teknologi yang Dipelajari
 
-**Tools:**
-Git, VS Code
----
+**Bahasa Pemrograman**
+- Python
+- JavaScript
+- HTML
+- CSS
 
-### Proyek Latihan & Tugas Kuliah
+**Tools**
+- Git & GitHub
+- VS Code
+- Linux
 
-Berikut adalah beberapa proyek kecil yang saya buat selama proses belajar:
+## Proyek Saya
+
+Berikut beberapa proyek dan tugas yang telah saya kerjakan:
 
 1. **[Kedai Senja : Website CRUD ](https://github.com/mhmdhisyam/kedai_senja.git)**  
    *Proyek pengembangan aplikasi web menggunakan Python dan framework Django.*
+
+## Sedang Dipelajari
+
+- Pemrograman Python
+- Struktur Data dan Algoritma
+- JavaScript
+- Git & GitHub
+- Pengembangan Web
+
+## Tujuan Belajar
+
+- Memperkuat dasar-dasar pemrograman
+- Membangun proyek untuk menerapkan ilmu yang dipelajari
+- Meningkatkan kemampuan pemecahan masalah
+- Berkembang menjadi seorang Software Engineer
+
+---
+
+*Belajar melalui praktik, berkembang melalui proses.* 
+
+
+
+
+
+
 
